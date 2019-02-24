@@ -13,8 +13,8 @@ DNS Sync for Cloudflare is a Plesk Extension which adds the option to sync the P
 
 ## FAQ
 
-**Q**: When does the Automatic DNS Sync feature trigger?
+**Q**: When does the Automatic DNS Sync feature trigger?  
 **A**: When the Plesk DNS Zone is updated
 
-**Q**: Can I disable the Traffic Thru Cloudflare option?
+**Q**: Can I disable the Traffic Thru Cloudflare option?  
 **A**: Yes, you can do this in the domain settings
